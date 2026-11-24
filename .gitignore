@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor and environment
+.idea/
+.venv/
+venv/
+
+# Generated data (large, can be recreated)
+data/*
+!data/.gitkeep
+
+# Logs and OS files
+*.log
+.DS_Store
