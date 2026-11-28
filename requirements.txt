@@ -1,0 +1,18 @@
+# Data handling
+pandas
+numpy
+openpyxl
+
+# Synthetic data generation
+faker
+
+# Forecasting
+statsmodels
+
+# ERPNext API access and settings
+requests
+python-dotenv
+pyyaml
+
+# Testing
+pytest
