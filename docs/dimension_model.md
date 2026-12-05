@@ -48,7 +48,7 @@ The first digit of a company code is the region (1 EMEA, 2 APAC, 3 Americas). Th
 
 ## 5. FX rates
 
-Each entity books in its local currency. Every financial record carries local currency, local amount, rate type, rate and USD amount. The FX table holds one row per currency, month and rate type, with source "Synthetic", from April 2022 to March 2028.
+Each entity books in its local currency. Every financial record carries local currency, local amount, rate type, rate and USD amount. The FX table holds one row per currency (USD included, at 1.0), rate type and applicable month, from April 2022 to March 2028, with scenario "Base" and source "Synthetic". Rates are quoted as US dollars per one unit of the local currency, so USD amount equals local amount times rate. Not every rate type exists for every month. Average and Closing exist only for actual months (April 2022 to October 2026), because future actual rates are unknown. Budget exists for every month, with one fixed rate per fiscal year set from the prior March closing rate. Forecast exists only for months after October 2026 and holds the last actual closing rate flat. The full table has 1,194 rows.
 
 | Rate type | Used for |
 |---|---|
